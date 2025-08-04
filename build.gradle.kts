@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "de.crafterlp"
-version = "1.0-SNAPSHOT"
+version = "1.0.0"
 
 repositories {
     mavenCentral()
@@ -31,12 +31,15 @@ tasks.test {
 publishing {
     publications {
         create<MavenPublication>("mavenJava") {
+            groupId = "de.crafterlp"
+            artifactId = "Jeloquent"
+            version = "1.0.0"
             from(components["java"])
         }
     }
     repositories {
         maven {
-            name = "GitHubPackages"
+            name = "Jeloquent"
             url = uri("https://maven.pkg.github.com/CrafterLP2007/Jeloquent")
             credentials {
                 username = System.getenv("GITHUB_ACTOR")
