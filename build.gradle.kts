@@ -32,15 +32,15 @@ publishing {
     publications {
         create<MavenPublication>("mavenJava") {
             groupId = "de.crafterlp"
-            artifactId = "Jeloquent"
+            artifactId = "jeloquent"
             version = "1.0.0"
             from(components["java"])
         }
     }
     repositories {
         maven {
-            name = "Jeloquent"
-            url = uri("https://maven.pkg.github.com/CrafterLP2007/Jeloquent")
+            name = "GitHubPackages"
+            url = uri("https://maven.pkg.github.com/crafterlp2007/jeloquent")
             credentials {
                 username = System.getenv("GITHUB_ACTOR")
                 password = System.getenv("GITHUB_TOKEN")
